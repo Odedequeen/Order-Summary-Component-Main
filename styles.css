@@ -1,0 +1,133 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+
+body {
+  display: flex;
+  border: 5px solid #2918c5;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 100px;
+}
+
+.main-outer {
+  font-family: "Red Hat Display", sans-serif;
+  font-size: 16px;
+  background-color: hsl(225, 100%, 95%);
+  background-image: url(./images/pattern-background-desktop.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  text-align: center;
+  font-weight: 500;
+  margin: 10px;
+  padding: 200px;
+  width: 100%;
+  height: 100%;
+}
+
+img {
+  border-radius: 15px;
+  width: 500px;
+}
+
+.music-icon {
+  width: 90px;
+  height: 80px;
+  background-image: lab(56.22% -3.27 -19.36);
+  border-radius: 15px;
+  padding: inline start 100px;
+}
+
+.down {
+  font-size: 16px;
+  background: hsl(225, 100%, 98%);
+  width: 500px;
+  height: auto;
+  margin: auto;
+  border-radius: 15px;
+}
+
+.subtitle {
+  color: hsl(223, 47%, 23%);
+}
+
+.titl {
+  font-weight: bold;
+  font-size: 30px;
+  color: #000;
+}
+
+.container {
+  position: relative;
+  top: 60px;
+  bottom: 60px;
+  border-radius: 20px;
+}
+
+.Annual-plan {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: hsl(222, 56%, 93%);
+  border-radius: 20px;
+  width: 500px;
+  height: 150px;
+  padding: 20px;
+  margin: auto;
+  font-size: large;
+  font-weight: 900;
+  margin-top: 20px;
+  padding-right: 50px;
+}
+
+.change {
+  padding-left: 100px;
+}
+
+.old-price {
+  font-weight: 200;
+  font-size: 15px;
+  color: hsl(224, 23%, 55%);
+}
+
+.button-one input[type="button"],
+.button-one button {
+  background-color: hsl(245, 75%, 52%);
+  color: antiquewhite;
+  font-size: 20px;
+  gap: 2px;
+  padding: 1px;
+  border-radius: 15px;
+  align-items: center;
+  height: 100px;
+  justify-content: center;
+  width: 500px;
+  margin-top: 19px;
+}
+
+.Cancel {
+  color: hsl(223, 47%, 23%);
+  font-size: 20px;
+  padding: 30px;
+  border-radius: 15px;
+  align-items: center;
+  height: 100px;
+  justify-content: center;
+  width: 500px;
+  margin: 10px;
+  text-align: center;
+}
+
+
+h5 {
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
